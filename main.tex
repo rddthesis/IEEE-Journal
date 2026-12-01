@@ -1,3 +1,4 @@
+
 \documentclass[conference]{IEEEtran}
 \IEEEoverridecommandlockouts
 % The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
@@ -9,101 +10,212 @@
 \usepackage{graphicx}
 \usepackage{textcomp}
 \usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
 \def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
-    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+		T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
 \begin{document}
-
-\title{Embedded Neural Network System for Multi-Class Classification of Adventitious Lung Sounds as an Aid to Physical Examination in Primary Health Care\\
-}
-
-\author{\IEEEauthorblockN{Cristian Dave T. Gulay}
-\IEEEauthorblockA{\textit{Computer Engineering Department} \\
-\textit{University of Science and Technology of Southern Philippines}\\
-Cagayan de Oro City, Philippines \\
-gulay.cristian123@gmail.com}
-\and
-\IEEEauthorblockN{Arjay M. Alaan}
-\IEEEauthorblockA{\textit{Computer Engineering Department} \\
-\textit{University of Science and Technology of Southern Philippines}\\
-Cagayan de Oro City, Philippines \\
-alaan.arjay18@gmail.com}
-\and
-\IEEEauthorblockN{Miguel Cecelio Z. Elican}
-\IEEEauthorblockA{\textit{Computer Engineering Department} \\
-\textit{University of Science and Technology of Southern Philippines}\\
-Cagayan de Oro City, Philippines \\
-elican.miguelcecelio@gmail.com}
-\and
-\IEEEauthorblockN{Denver Jay B. Palabon}
-\IEEEauthorblockA{\textit{Computer Engineering Department} \\
-\textit{University of Science and Technology of Southern Philippines}\\
-Cagayan de Oro City, Philippines \\
-palabon.denverjay@gmail.com}
-\and
-\IEEEauthorblockN{Loraine Mae B. Piagola}
-\IEEEauthorblockA{\textit{Computer Engineering Department} \\
-\textit{University of Science and Technology of Southern Philippines}\\
-Cagayan de Oro City, Philippines \\
-piagola.loraine23@gmail.com}
-}
-
-\maketitle
-
-\begin{abstract}
-This document is a model and instructions for \LaTeX.
-This and the IEEEtran.cls file define the components of your paper [title, text, heads, etc.]. *CRITICAL: Do Not Use Symbols, Special Characters, Footnotes, 
-or Math in Paper Title or Abstract.
-\end{abstract}
-
-\begin{IEEEkeywords}
-component, formatting, style, styling, insert.
-\end{IEEEkeywords}
-
-\section{Introduction}
-
-\section{Related Work}
-
-\section{Materials and Methods}
-
-\section{Results and Discussion}
-
-\section{Conclusion}
-
-\section{Acknowledgment}
-
-\section{References}
-
-Please number citations consecutively within brackets \cite{b1}. The 
-sentence punctuation follows the bracket \cite{b2}. Refer simply to the reference 
-number, as in \cite{b3}---do not use ``Ref. \cite{b3}'' or ``reference \cite{b3}'' except at 
-the beginning of a sentence: ``Reference \cite{b3} was the first $\ldots$''
-
-Number footnotes separately in superscripts. Place the actual footnote at 
-the bottom of the column in which it was cited. Do not put footnotes in the 
-abstract or reference list. Use letters for table footnotes.
-
-Unless there are six authors or more give all authors' names; do not use 
-``et al.''. Papers that have not been published, even if they have been 
-submitted for publication, should be cited as ``unpublished'' \cite{b4}. Papers 
-that have been accepted for publication should be cited as ``in press'' \cite{b5}. 
-Capitalize only the first word in a paper title, except for proper nouns and 
-element symbols.
-
-For papers published in translation journals, please give the English 
-citation first, followed by the original foreign-language citation \cite{b6}.
-
-\begin{thebibliography}{00}
-\bibitem{b1} G. Eason, B. Noble, and I. N. Sneddon, ``On certain integrals of Lipschitz-Hankel type involving products of Bessel functions,'' Phil. Trans. Roy. Soc. London, vol. A247, pp. 529--551, April 1955.
-\bibitem{b2} J. Clerk Maxwell, A Treatise on Electricity and Magnetism, 3rd ed., vol. 2. Oxford: Clarendon, 1892, pp.68--73.
-\bibitem{b3} I. S. Jacobs and C. P. Bean, ``Fine particles, thin films and exchange anisotropy,'' in Magnetism, vol. III, G. T. Rado and H. Suhl, Eds. New York: Academic, 1963, pp. 271--350.
-\bibitem{b4} K. Elissa, ``Title of paper if known,'' unpublished.
-\bibitem{b5} R. Nicole, ``Title of paper with only first word capitalized,'' J. Name Stand. Abbrev., in press.
-\bibitem{b6} Y. Yorozu, M. Hirano, K. Oka, and Y. Tagawa, ``Electron spectroscopy studies on magneto-optical media and plastic substrate interface,'' IEEE Transl. J. Magn. Japan, vol. 2, pp. 740--741, August 1987 [Digests 9th Annual Conf. Magnetics Japan, p. 301, 1982].
-\bibitem{b7} M. Young, The Technical Writer's Handbook. Mill Valley, CA: University Science, 1989.
-\bibitem{b8} D. P. Kingma and M. Welling, ``Auto-encoding variational Bayes,'' 2013, arXiv:1312.6114. [Online]. Available: https://arxiv.org/abs/1312.6114
-\bibitem{b9} S. Liu, ``Wi-Fi Energy Detection Testbed (12MTC),'' 2023, gitHub repository. [Online]. Available: https://github.com/liustone99/Wi-Fi-Energy-Detection-Testbed-12MTC
-\bibitem{b10} ``Treatment episode data set: discharges (TEDS-D): concatenated, 2006 to 2009.'' U.S. Department of Health and Human Services, Substance Abuse and Mental Health Services Administration, Office of Applied Studies, August, 2013, DOI:10.3886/ICPSR30122.v2
-\bibitem{b11} K. Eves and J. Valasek, ``Adaptive control for singularly perturbed systems examples,'' Code Ocean, Aug. 2023. [Online]. Available: https://codeocean.com/capsule/4989235/tree
-\end{thebibliography}
-
+	
+	\title{Embedded Neural Network System for Multi-Class Classification of Adventitious Lung Sounds as an Aid to Physical Examination in Primary Health Care\\
+	}
+	
+	\author{\IEEEauthorblockN{Cristian Dave T. Gulay}
+		\IEEEauthorblockA{\textit{Computer Engineering Department} \\
+			\textit{University of Science and Technology of Southern Philippines}\\
+			Cagayan de Oro City, Philippines \\
+			gulay.cristian123@gmail.com}
+		\and
+		\IEEEauthorblockN{Arjay M. Alaan}
+		\IEEEauthorblockA{\textit{Computer Engineering Department} \\
+			\textit{University of Science and Technology of Southern Philippines}\\
+			Cagayan de Oro City, Philippines \\
+			alaan.arjay18@gmail.com}
+		\and
+		\IEEEauthorblockN{Miguel Cecelio Z. Elican}
+		\IEEEauthorblockA{\textit{Computer Engineering Department} \\
+			\textit{University of Science and Technology of Southern Philippines}\\
+			Cagayan de Oro City, Philippines \\
+			elican.miguelcecelio@gmail.com}
+		\and
+		\IEEEauthorblockN{Denver Jay B. Palabon}
+		\IEEEauthorblockA{\textit{Computer Engineering Department} \\
+			\textit{University of Science and Technology of Southern Philippines}\\
+			Cagayan de Oro City, Philippines \\
+			palabon.denverjay@gmail.com}
+		\and
+		\IEEEauthorblockN{Loraine Mae B. Piagola}
+		\IEEEauthorblockA{\textit{Computer Engineering Department} \\
+			\textit{University of Science and Technology of Southern Philippines}\\
+			Cagayan de Oro City, Philippines \\
+			piagola.loraine23@gmail.com}
+	}
+	
+	\maketitle
+	
+	\begin{abstract}
+		Auscultation is a core part of the physical examination in primary health care, but identifying the type of an abnormal lung sound depends on the examiner's training and hearing, and trained examiners are scarce in many communities. This paper presents a portable embedded system that aids health workers by classifying adventitious lung sounds recorded at twelve standard chest positions. A stethoscope coupled to a digital MEMS microphone feeds a Raspberry Pi 4, which checks recording quality, extracts acoustic features, and runs a neural network with two outputs: a first output that separates no adventitious sound detected from adventitious sound detected, and a second output that names the sound as a wheeze, crackle, or rhonchus. The system reports a classification of lung sounds and their chest locations; it does not provide a diagnosis and is not intended for early detection of disease. Five candidate networks, including a temporal convolutional network, are compared on the public HF\_Lung\_V1 database and on consented community recordings from Barangay Carmen, Cagayan de Oro City. The locked prototype will then be tested independently against the findings of a pulmonologist, and its usability will be rated by health workers with the System Usability Scale. This paper describes the motivation, related work, and the hardware, software, data, and evaluation methods of the study.
+	\end{abstract}
+	
+	\begin{IEEEkeywords}
+		lung sound classification, adventitious sounds, auscultation, temporal convolutional network, embedded system, Raspberry Pi, primary health care
+	\end{IEEEkeywords}
+	
+	\section{Introduction}
+	Respiratory diseases remain among the leading causes of illness and death worldwide, and chronic respiratory diseases and infections such as pneumonia and tuberculosis (TB) weigh most heavily on low- and middle-income countries where access to care is limited \cite{who_crd}. In the Philippines, pneumonia, chronic obstructive pulmonary disease (COPD), and TB continue to account for a considerable share of reported deaths \cite{psa}. Local records show the same pattern. In Cagayan de Oro City, TB (all forms) was the third leading cause of morbidity in 2025 with 4,914 recorded cases (632.21 per 100,000 population), up from 2,563 cases (350.59 per 100,000) in 2020 \cite{cho}. The same City Health Office table lists influenza-like illness (1,253 cases), pneumonia (1,001), and COPD (566) among the leading causes of morbidity in 2025 \cite{cho}. Age-disaggregated records show that the TB burden falls mainly on adults: in each year with itemized age data, 67.4\% to 70.5\% of cases with a recorded age were aged 20 to 59 years \cite{cho}.
+	
+	Standard diagnostic procedures such as chest radiography, spirometry, and laboratory testing require specialized equipment, trained personnel, and access to a health facility \cite{gold,who_crd}. Delays in seeking care, often driven by cost and limited access, mean that many conditions are identified late \cite{schwarz,tanimura}. In these settings the physical examination by a primary care health worker is often the main assessment available. The WHO package of essential noncommunicable disease interventions (PEN) for primary health care builds its respiratory protocol on history, symptoms, simple measurements, and clinical examination \cite{who_pen}. Lung sounds are an important finding in that examination, yet they are noted by the examiner and are not measured or recorded in a standard way.
+	
+	Auscultation with a stethoscope is the usual way to detect adventitious lung sounds such as wheezes, crackles, and rhonchi, which reflect changes in airway patency, airflow, and lung tissue \cite{bohadana,sarkar,broaddus}. Auscultation is nevertheless subjective. Different examiners may describe the same sound differently, and findings are rarely recorded in a form that can be compared between examiners or over time. Advances in machine learning have enabled automated analysis of physiological signals, including respiratory sounds \cite{alqudaihi,bai}, which makes a standardized, recorded classification of lung sounds feasible on low-cost hardware.
+	
+	This paper presents an embedded neural network system that classifies the type of adventitious lung sound at each of twelve auscultation points and reports the chest location, as an aid to the health worker's physical examination. The system labels each recording as no adventitious sound detected (NASD) or adventitious sound detected (ASD) and, for ASD, names the sound as a wheeze, crackle, or rhonchus. The scope is deliberately limited. The system does not diagnose, does not predict a specific disease, and is not a tool for early detection, because adventitious sounds are often absent in the early stages of respiratory disease. A NASD result means only that none of the target sounds was detected; it does not mean that the lungs are healthy. The system is meant to fit within existing guidelines such as WHO PEN \cite{who_pen} and does not replace any step of them.
+	
+	The study has three objectives: (1) to design and build a stethoscope-based prototype that captures breathing sounds from multiple auscultation points; (2) to train a neural network model and test it with live recordings from participants; and (3) to evaluate the integrated system against the findings of a pulmonology expert and to assess its usability among intended end-users. The study is limited to adults aged 18 to 65 years, and to the three target sounds, because these are provided in sufficient numbers by the public HF\_Lung\_V1 database used for training \cite{hsu}. Stridor, pleural friction rub, diminished breath sounds, and the fine and coarse crackle subtypes are outside the scope. The rest of this paper is organized as follows. Section~II reviews related work, Section~III describes the materials and methods, and Sections~IV and V are reserved for results and conclusions.
+	
+	\section{Related Work}
+	\subsection{Auscultation and Adventitious Lung Sounds}
+	Normal breath sounds are vesicular, bronchovesicular, or bronchial, depending on their acoustic characteristics and the chest location where they are heard. Adventitious sounds are classed as continuous or discontinuous. Wheezes are continuous, high-pitched, musical sounds produced by airway narrowing and are commonly associated with asthma and COPD \cite{kim,bohadana}. Crackles are discontinuous, non-musical sounds produced by the sudden opening of collapsed airways. Rhonchi are continuous, low-pitched, snoring-like sounds produced by secretions in the larger airways \cite{kim,bohadana}. Systematic comparison of symmetric chest locations is recommended because findings differ by region and by disease: pneumonia tends to give focal crackles and bronchial breath sounds over the affected lobe, whereas COPD and asthma give more diffuse and bilateral findings \cite{mcgee,priftis}. This is the reason the proposed system records at twelve standardized points, four anterior and eight posterior, instead of a single site.
+	
+	\subsection{Deep Learning for Respiratory Sound Analysis}
+	Deep learning models learn discriminative spectral and temporal representations directly from audio and have been widely applied to respiratory sounds \cite{xia}. Kim et al. converted lung sounds into spectrogram images and applied a frozen VGG16 for feature extraction. They reported 86.5\% accuracy for normal versus abnormal sounds and 85.7\% accuracy for classifying crackles, wheezes, and rhonchi, with the lowest F1-score (69\%) for rhonchi, which they attributed to disagreement among clinicians who labeled the data \cite{kim}. Zhang et al. used a small multilayer perceptron (MLP) for healthy versus ASD classification and reached 94\% test accuracy, but on a dataset of only 112 subjects from a single center, and for the binary task only \cite{zhang}. Engin et al. paired gammatonegram inputs with DenseNet201 and reported 97.3\% accuracy, while noting the absence of standardized preprocessing, class imbalance, difficult respiratory cycle segmentation, and noise at low frequencies \cite{engin}. Petmezas et al. combined a CNN with a long short-term memory (LSTM) network and focal loss on the ICBHI 2017 database, and obtained 76.39\% accuracy but only 52.78\% sensitivity under interpatient cross-validation, which shows how hard it is to generalize across patients \cite{petmezas}.
+	
+	Temporal convolutional networks (TCNs), which use causal, dilated convolutions, have been proposed as an alternative to recurrent models for sequence modeling \cite{bai}. Le et al. built a multi-level TCN on a fine-tuned VGG19 backbone and reported sensitivity and specificity between 79.71\%/90.13\% at the cycle level and 93.64\%/92.00\% at the recording level on ICBHI 2017; they also pointed to data leakage from splits that are not at the patient level \cite{le}. Fernando et al. proposed a lightweight multi-branch TCN for lung sound event detection that outperformed LSTM and GRU baselines with only 276,255 trainable parameters and added post-hoc interpretability \cite{fernando}.
+	
+	\subsection{Gaps Addressed by This Work}
+	Table~\ref{tab:related} summarizes the reviewed studies and the gap each leaves open. Across them, the recurring limitations are small or imbalanced datasets, non-standard preprocessing, limited noise robustness, and an emphasis on software only, with little attention to a physical device that can be used in the field. Models that explicitly capture temporal structure tend to be more robust. A TCN is attractive here for three reasons: its dilated convolutions capture multi-scale temporal patterns that separate crackles, wheezes, and rhonchi; its convolutions run in parallel, which suits on-device inference; and a TCN can reach good sensitivity with few parameters \cite{fernando,le}. The present work therefore combines MFCC and GFCC features and a TCN with a complete portable prototype, and it compares the TCN against four other candidates under identical conditions.
+	
+	\begin{table*}[t]
+		\caption{Summary of Reviewed Models and Gaps Addressed by the Proposed System}
+		\label{tab:related}
+		\centering
+		\small
+		\begin{tabular}{p{2.4cm}p{3.2cm}p{5.0cm}p{5.6cm}}
+			\toprule
+			\textbf{Study} & \textbf{Model} & \textbf{Gap} & \textbf{Proposed system} \\
+			\midrule
+			Kim et al. \cite{kim} & VGG16 transfer learning, spectrograms & Static spectrograms discard the sequential structure of breathing cycles & MFCC and GFCC sequences with a TCN that models temporal dependencies \\
+			Zhang et al. \cite{zhang} & MLP (15-30-20) & 112 subjects, single center, binary task, no temporal modeling & Twelve standardized points; NASD/ASD plus wheeze, crackle, rhonchus \\
+			Engin et al. \cite{engin} & DenseNet201, gammatonegram & No standard preprocessing; class imbalance; cycle segmentation issues & Defined preprocessing pipeline; class weights applied within training only \\
+			Le et al. \cite{le} & VGG19 + dual-branch TCN & Heavy backbone makes on-device use impractical & Lightweight TCN on Raspberry Pi 4 \\
+			Petmezas et al. \cite{petmezas} & CNN-LSTM, focal loss & Software only; low sensitivity across patients & Hardware prototype with stethoscope, MEMS microphone, and display \\
+			Fernando et al. \cite{fernando} & Multi-branch TCN + MLP & Event detection only; poor generalization on limited, noisy data & TCN with MFCC/GFCC input and classification at twelve points \\
+			\bottomrule
+		\end{tabular}
+	\end{table*}
+	
+	\section{Materials and Methods}
+	\subsection{Study Design and Ethical Safeguards}
+	The work follows a Modified Waterfall software development life cycle with four stages: data gathering, requirements analysis, design and development, and testing, with the option to return to an earlier stage when testing shows that changes are needed. Human-participant work has three phases. In Phase 1, recordings are collected at the barangay health center in Barangay Carmen for model development and internal validation. In Phase 2, the locked prototype is tested at the partner pulmonologist's clinic (CUMC) and compared with the pulmonologist's independent findings. In Phase 3, eligible Barangay Carmen Health Workers and the partner pulmonologist rate usability. The study follows the 2022 National Ethical Guidelines for Research Involving Human Participants \cite{negrihp} and the Data Privacy Act of 2012 \cite{dpa}. Recruitment requires written ethics clearance and site permission, and each phase uses its own written consent form in English and Bisaya-Cebuano. Recordings are made over the participant's shirt, are coded, and are kept in encrypted local storage. Clinical care and referral follow the clinician's independent examination, and prototype outputs are used for research evaluation only.
+	
+	% FIGURE 1 - SINGLE COLUMN
+	\begin{figure}[t]
+		\centering
+		\includegraphics[width=\columnwidth]{figures/fig1_system_architecture.png}
+		\caption{System architecture of the proposed lung sound classification device, from stethoscope auscultation and microphone capture through preprocessing, neural network classification, and display of results by auscultation point.}
+		\label{fig:system_architecture}
+	\end{figure}
+	
+	\subsection{Hardware Design}
+	Fig.~\ref{fig:system_architecture} shows the overall architecture. The prototype has five components: a stethoscope, a MEMS microphone, a microprocessor, a power source, and a display. Each was chosen by comparing candidates on electrical compatibility, interface, software support, size, and cost in the Philippine market, so that all parts run from a single 5~V supply. Table~\ref{tab:hw} lists the selected parts. The Raspberry Pi 4 Model B (4~GB) was chosen because stable neural network inference in Python needs more memory than microcontroller-class boards or the Pi Zero 2~W provide \cite{ravi}, and because Python and common machine learning libraries run on it directly. The acoustic signal passes from the stethoscope tubing to the sound port of an INMP441 digital microphone, which outputs audio over I2S directly to the Pi, so no external analog-to-digital converter is needed \cite{tdk}. A 100~nF ceramic capacitor between the supply and ground pins of the microphone suppresses power-rail noise. The microphone connects to GPIO 18, 19, and 20; four push buttons (Power, Start, Reset, Next) use GPIO 6, 12, 16, and 26 in an active-low configuration. A 20{,}000~mAh power bank rated at 5~V/3~A was selected because the Pi 4 needs 3~A under load \cite{rpi}; the estimated peak system draw is about 2{,}200~mA, giving a theoretical 7.7~h and a conservative 5--6~h runtime. All parts are housed in a PETG 3D-printed chassis with ventilation for the processor, a thermal divider between the battery and the processor, and an acoustically foamed compartment for the microphone. The assembled device weighs about 1.17~kg (Fig.~\ref{fig:device}).
+	
+	\begin{table}[t]
+		\caption{Selected Hardware Components and Estimated Cost}
+		\label{tab:hw}
+		\centering
+		\small
+		\begin{tabular}{p{3.4cm}p{2.0cm}r}
+			\toprule
+			\textbf{Component} & \textbf{Role} & \textbf{Cost (PHP)} \\
+			\midrule
+			Raspberry Pi 4 Model B, 4~GB & Processing & 10,000 \\
+			3M Littmann Classic III & Acoustic transducer & 7,600 \\
+			INMP441 MEMS microphone (I2S) & Digitization & 250 \\
+			20,000~mAh USB-C power bank (5~V/3~A) & Power & 1,800 \\
+			4.3-inch Raspberry Pi touchscreen (HDMI + USB) & Display & 2,000 \\
+			\midrule
+			\textbf{Total} & & \textbf{21,650} \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\begin{figure}[t]
+		\centering
+		\includegraphics[width=\columnwidth]{figures/fig2_device_internal.png}
+		\caption{Internal composition of the prototype chassis (total weight with components: 1,174~g).}
+		\label{fig:device}
+	\end{figure}
+	
+	\subsection{Embedded Software and Data Flow}
+	The software is written in Python 3 on Raspberry Pi OS and is organized in modules for capture, preprocessing, feature extraction, inference, and display. Audio is captured with the sounddevice library through the ALSA driver. SciPy and librosa handle signal processing and feature extraction, and the selected network is exported to the Pi and runs locally without an internet connection. For each of the four anterior and eight posterior points, the operator explains the placement, asks the participant's permission, and records eight seconds of breathing sound over the shirt. The audio is standardized to 4~kHz, band-pass filtered, notch filtered at 60 and 120~Hz, corrected for DC offset, and gain-normalized with a soft limiter. A signal-quality checkpoint then examines clipping, signal level, and the share of low-frequency rumble, and a failed recording may be repeated at the same point with the participant's permission. Each accepted point supplies one acoustic input to the network, which returns two outputs (Section~III-F). A session is complete only when all 12 points have valid recordings. The session is reported as ASD if at least one point is ASD and as NASD if all 12 points are NASD. The display shows the number of points with the reported result out of 12 and, for ASD, the affected locations. For each ASD point the unrounded Softmax score of the winning subtype is kept. The scores are summed per subtype, divided by the total over the three subtypes, and multiplied by 100 to give relative subtype percentages, which are ranked on the display.
+	
+	\subsection{Participants, Sample Size, and Reference Standard}
+	\emph{Phase 1 (community).} Participants are residents of Barangay Carmen aged 18 to 65 years who can follow breathing instructions, give written consent, and have a reported history of respiratory disease. Authorized health center personnel form a pool of potentially eligible residents from reported cases, and the invitation order is randomized without replacement. The target is 42 participants, obtained from Slovin's formula, $n = N/(1+Ne^2)$, with $N=569$ reported cases and a 15\% margin of error, which gives 41.22 and is rounded up to 42 \cite{tejada}. With 12 points each, this can yield up to 504 recordings. Residents are excluded if they have congestive heart failure, pleural effusion, clinically significant kyphosis or scoliosis, severe obesity (BMI $\geq$ 40~kg/m$^2$), or suspected contagious respiratory infection, and they are excluded from the NASD reference group if they have a smoking history above five pack-years, currently vape, or have pulmonary fibrosis or lung scarring. After collection, the partner pulmonologist labels each coded recording independently of any prototype prediction, and only recordings that pass the quality check and receive a reliable label enter the development dataset.
+	
+	\emph{Phase 2 (independent test).} Up to 30 eligible patients aged 18 to 65 years are invited in order of availability over three clinic days at CUMC, which can yield up to 360 point recordings. Recordings from this phase are reserved for independent testing and are never used to train, modify, or select the model. The pulmonologist examines the same 12 points with a clinical stethoscope and records a reference finding at each point before seeing the prototype output. A point is labeled ASD if a wheeze, crackle, or rhonchus is identified, and mixed or uncertain sounds are documented under predefined rules.
+	
+	\emph{Phase 3 (usability).} All eligible Barangay Carmen Health Workers and the partner pulmonologist are invited to complete the ten-item System Usability Scale (SUS) \cite{brooke} under separate consent. The pulmonologist rates actual operation during Phase 2, and the health workers operate the device after a guided demonstration with simulation or approved non-identifiable recordings.
+	
+	\subsection{Dataset and Preprocessing}
+	Model development uses the public HF\_Lung\_V1 database, released under a CC BY 4.0 license \cite{hsu}. It holds 9,765 fifteen-second recordings from 279 adult subjects, sampled at 4,000~Hz with 16-bit depth at eight chest locations using a Littmann 3200 electronic stethoscope and a custom multichannel device. Event-level labels include 8,457 wheeze, 4,740 rhonchus, 686 stridor, and 15,606 crackle annotations. This work uses NASD and the three target sounds; stridor and indeterminate clips are documented separately and excluded from single-label analysis. Cleaning checked for unreadable audio, silence, clipping, and exact duplicates, which were found with file and decoded-audio hashes. Values outside the outer interquartile fences ($Q1-3\,\mathrm{IQR}$, $Q3+3\,\mathrm{IQR}$) within each class and device were flagged for review before a clip was retained or excluded.
+	
+	The same preprocessing is applied to every split. Clips are single-channel at 4,000~Hz, with the DC offset removed, a fourth-order Butterworth band-pass filter from 50 to 1,000~Hz applied in both directions, stationary noise reduced, and the waveform normalized to a root mean square (RMS) amplitude of 0.05. Clips are time-stretched to two seconds, padded or trimmed to 8,000 samples, and RMS-normalized again. Because the field protocol records eight seconds per point, the handling of field recordings by the selected model will be verified before the prototype is locked for CUMC testing. The public recording devices differ from the prototype, which may affect performance. Fig.~\ref{fig:clips} shows one preprocessed clip from each class.
+	
+	For the public data, clips were split by stratified group splitting into 70\% training, 15\% validation, and 15\% held-out test, grouped by recording date taken from the source recording identifier. The split assignments were checked so that no recording date, source recording, file hash, or audio hash appears in more than one split. For local data, each participant is assigned to a single partition before segmentation, and all segments from that participant stay together to prevent leakage. CUMC recordings are used only to test the locked prototype and are reported separately from public-data results.
+	
+	\begin{figure}[t]
+		\centering
+		\includegraphics[width=\columnwidth]{figures/fig3_waveforms_spectrograms.png}
+		\caption{Preprocessed two-second clips from each class: waveforms (left) and spectrograms (right) for NASD, crackle, wheeze, and rhonchi.}
+		\label{fig:clips}
+	\end{figure}
+	
+	\subsection{Features and Candidate Models}
+	For each two-second clip, whole-clip time-domain features (RMS amplitude, zero-crossing rate) and spectral features (centroid, spread, roll-off, dominant frequency, flatness) were saved for analysis. Frame-level features are 13 mel-frequency cepstral coefficients (MFCCs) and 13 gammatone frequency cepstral coefficients (GFCCs) computed with a 256-sample frame and a 64-sample hop at 4~kHz (64~ms frame, 16~ms hop), giving 122 frames of 26 coefficients per clip.
+	
+	Five candidate classifiers are compared under identical splits and conditions: a TCN, an MLP, a CNN, an LSTM, and a CNN--LSTM. They are informed by the studies in Section~II \cite{bai,zhang,kim,fernando,petmezas}. The TCN takes the MFCC and GFCC sequence and uses three residual blocks of 64 channels, each with two one-dimensional convolutions of kernel size three, weight normalization, ReLU activation, and dropout of 0.20, with dilations of 1, 2, and 4. Global average pooling yields one vector shared by two output heads. The binary head predicts NASD or ASD, and the subtype head predicts crackle, wheeze, or rhonchus. All labeled clips contribute to the binary loss, whereas only ASD clips contribute to the subtype loss. On the public data, an ASD Softmax score of at least 0.50 gives an ASD decision. The MLP uses whole-clip and summarized cepstral features, the CNN learns from spectrograms, the LSTM reads the MFCC and GFCC sequence frame by frame, and the CNN--LSTM passes convolutional spectrogram patterns to an LSTM. Each produces the same two outputs.
+	
+	\subsection{Training and Deployment}
+	Training uses PyTorch with the AdamW optimizer (learning rate 0.001, weight decay 0.01), a batch size of 64, at most 200 epochs, and early stopping after 15 epochs without improvement in the combined validation loss; the checkpoint with the lowest combined validation loss is kept. Class weights for each head are computed from training labels only, feature normalization is fitted on the training partition, and any augmentation or majority-class downsampling is applied only within training so that validation and test sets keep their original class distributions. Public-data experiments may run on Google Colab, and training that involves participant recordings runs in the approved local environment. The selection rule is defined before the models are compared and weighs macro F1-score, per-class recall, processing time, and whether the model runs on the Raspberry Pi 4. The selected model is exported to the Pi, checked on sample recordings, and then locked together with its preprocessing settings and decision rule before CUMC testing.
+	
+	\subsection{Evaluation}
+	Each output head is first evaluated separately: a $2\times2$ confusion matrix compares NASD and ASD with the pulmonologist's findings, and a $3\times3$ matrix compares the subtype head at points with a clear reference label. The main measure of the final system is a $4\times4$ confusion matrix (NASD, crackle, wheeze, rhonchus) at each auscultation point. If the first head predicts NASD, the final output is NASD even when the second head predicts a subtype, and such a point counts as a missed sound. Overall accuracy, precision (PPV), recall (sensitivity), specificity, F1-score, and negative predictive value (NPV) are computed per class from the true positive (TP), true negative (TN), false positive (FP), and false negative (FN) counts, for example precision $=\mathrm{TP}/(\mathrm{TP}+\mathrm{FP})$, recall $=\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$, and $F_1 = 2PR/(P+R)$. On the public held-out test set the Matthews correlation coefficient (MCC) is also reported, since it stays informative when classes differ in size. Where possible, 95\% confidence intervals account for several points coming from the same participant. ROC and precision--recall curves may be used to study threshold behavior, but during CUMC testing the locked prototype uses argmax over the relevant output, and this rule stays fixed. System-level measures include the number of recordings that fail the quality check, the number repeated, sessions that end before 12 valid points, and the time the Raspberry Pi 4 takes to process a recording and produce a classification. Usability is reported as the standard 0--100 SUS score. Development, public held-out, and independent CUMC results are reported separately.
+	
+	\section{Results and Discussion}
+	
+	\section{Conclusion}
+	
+	\section{Acknowledgment}
+	
+	\begin{thebibliography}{00}
+		\bibitem{who_crd} World Health Organization, ``Chronic respiratory diseases,'' 2023. [Online]. Available: https://www.who.int/health-topics/chronic-respiratory-diseases
+		\bibitem{psa} Philippine Statistics Authority, ``Causes of death in the Philippines (2024 preliminary report),'' 2026. [Online]. Available: https://psa.gov.ph/statistics/vital-statistics
+		\bibitem{cho} City Health Office of Cagayan de Oro, ``Leading causes of morbidity---all ages, 2020--2025,'' unpublished raw data, obtained by letter of request, Jul. 21, 2026.
+		\bibitem{gold} Global Initiative for Chronic Obstructive Lung Disease, ``Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease (2024 report),'' 2024. [Online]. Available: https://goldcopd.org
+		\bibitem{schwarz} T. Schwarz, A. E. Schmidt, J. Bobek, and J. Ladurner, ``Barriers to accessing health care for people with chronic conditions: a qualitative interview study,'' \textit{BMC Health Serv. Res.}, vol. 22, no. 1, p. 1037, 2022.
+		\bibitem{tanimura} T. Tanimura \textit{et al.}, ``Financial burden for tuberculosis patients in low- and middle-income countries: a systematic review,'' \textit{Eur. Respir. J.}, vol. 43, no. 6, pp. 1763--1775, 2014.
+		\bibitem{who_pen} World Health Organization, \textit{WHO Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care}. Geneva, Switzerland: WHO, 2020.
+		\bibitem{bohadana} A. Bohadana, G. Izbicki, and S. S. Kraman, ``Fundamentals of lung auscultation,'' \textit{N. Engl. J. Med.}, vol. 370, no. 8, pp. 744--751, 2014.
+		\bibitem{sarkar} M. Sarkar \textit{et al.}, ``Auscultation of the respiratory system,'' \textit{Ann. Thorac. Med.}, vol. 10, no. 3, pp. 158--168, 2015.
+		\bibitem{broaddus} V. C. Broaddus \textit{et al.}, Eds., \textit{Murray \& Nadel's Textbook of Respiratory Medicine}, 7th ed. Philadelphia, PA, USA: Elsevier, 2022.
+		\bibitem{alqudaihi} K. S. Alqudaihi \textit{et al.}, ``Cough sound detection and diagnosis using artificial intelligence techniques: Challenges and opportunities,'' \textit{IEEE Access}, vol. 9, pp. 102327--102344, 2021.
+		\bibitem{bai} S. Bai, J. Z. Kolter, and V. Koltun, ``An empirical evaluation of generic convolutional and recurrent networks for sequence modeling,'' 2018, arXiv:1803.01271.
+		\bibitem{hsu} F. Hsu \textit{et al.}, ``Benchmarking of eight recurrent neural network variants for breath phase and adventitious sound detection on a self-developed open-access lung sound database---HF\_Lung\_V1,'' \textit{PLoS ONE}, vol. 16, no. 7, Art. no. e0254134, 2021.
+		\bibitem{kim} Y. Kim \textit{et al.}, ``Respiratory sound classification for crackles, wheezes, and rhonchi in the clinical field using deep learning,'' \textit{Sci. Rep.}, vol. 11, no. 1, Art. no. 17186, 2021.
+		\bibitem{mcgee} S. R. McGee, \textit{Evidence-Based Physical Diagnosis}, 6th ed. Philadelphia, PA, USA: Elsevier, 2025.
+		\bibitem{priftis} K. N. Priftis, L. J. Hadjileontiadis, and M. L. Everard, Eds., \textit{Breath Sounds: From Basic Science to Clinical Practice}. Cham, Switzerland: Springer, 2018.
+		\bibitem{xia} T. Xia, J. Han, and J. Mascolo, ``Exploring machine learning for audio-based respiratory condition screening: A concise review of databases, methods, and open issues,'' \textit{Exp. Biol. Med.}, vol. 247, no. 22, pp. 2053--2061, 2022.
+		\bibitem{zhang} W. Zhang \textit{et al.}, ``High-accuracy lung sound classification for healthy versus ASD diagnosis using artificial neural network,'' \textit{Front. Bioeng. Biotechnol.}, vol. 13, Art. no. 1583416, 2025.
+		\bibitem{engin} M. A. Engin, R. U. Arslan, \.{I}. S. Yapici, S. Aras, and A. Gangal, ``Deep learning-based classification of common lung sounds via auto-detected respiratory cycles,'' \textit{Bioengineering}, vol. 13, no. 2, p. 170, 2026.
+		\bibitem{petmezas} G. Petmezas \textit{et al.}, ``Automated lung sound classification using a hybrid CNN-LSTM network and focal loss function,'' \textit{Sensors}, vol. 22, no. 3, p. 1232, 2022.
+		\bibitem{le} K. T. Le, G. Byun, S. M. Raza, D. Le, and H. Choo, ``Respiratory anomaly and disease detection using multi-level temporal convolutional networks,'' \textit{IEEE J. Biomed. Health Inform.}, vol. 29, no. 7, pp. 4834--4846, 2025.
+		\bibitem{fernando} T. Fernando, S. Sridharan, S. Denman, H. Ghaemmaghami, and C. Fookes, ``Robust and interpretable temporal convolution network for event detection in lung sound recordings,'' 2021, arXiv:2106.15835.
+		\bibitem{negrihp} Philippine Health Research Ethics Board, \textit{National Ethical Guidelines for Research Involving Human Participants}. Philippine Council for Health Research and Development, Department of Science and Technology, 2022.
+		\bibitem{dpa} Republic of the Philippines, ``Data Privacy Act of 2012,'' Republic Act No. 10173, 2012.
+		\bibitem{ravi} D. Ravi \textit{et al.}, ``Deep learning for health informatics,'' \textit{IEEE J. Biomed. Health Inform.}, vol. 21, no. 1, pp. 4--21, 2017.
+		\bibitem{tdk} TDK Corporation, ``INMP441 MEMS microphone,'' product page. [Online]. Available: https://product.tdk.com
+		\bibitem{rpi} Raspberry Pi Ltd., ``Raspberry Pi documentation.'' [Online]. Available: https://www.raspberrypi.com/documentation
+		\bibitem{tejada} J. J. Tejada and J. R. B. Punzalan, ``On the misuse of Slovin's formula,'' \textit{Philipp. Stat.}, vol. 61, no. 1, pp. 129--136, 2012.
+		\bibitem{brooke} J. Brooke, ``SUS: A quick and dirty usability scale,'' in \textit{Usability Evaluation in Industry}, P. W. Jordan \textit{et al.}, Eds. London, U.K.: Taylor \& Francis, 1996, pp. 189--194.
+	\end{thebibliography}
+	
 \end{document}
