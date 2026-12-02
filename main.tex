@@ -82,26 +82,23 @@
 	Temporal convolutional networks (TCNs), which use causal, dilated convolutions, have been proposed as an alternative to recurrent models for sequence modeling \cite{bai}. Le et al. built a multi-level TCN on a fine-tuned VGG19 backbone and reported sensitivity and specificity between 79.71\%/90.13\% at the cycle level and 93.64\%/92.00\% at the recording level on ICBHI 2017; they also pointed to data leakage from splits that are not at the patient level \cite{le}. Fernando et al. proposed a lightweight multi-branch TCN for lung sound event detection that outperformed LSTM and GRU baselines with only 276,255 trainable parameters and added post-hoc interpretability \cite{fernando}.
 	
 	\subsection{Gaps Addressed by This Work}
-	Table~\ref{tab:related} summarizes the reviewed studies and the gap each leaves open. Across them, the recurring limitations are small or imbalanced datasets, non-standard preprocessing, limited noise robustness, and an emphasis on software only, with little attention to a physical device that can be used in the field. Models that explicitly capture temporal structure tend to be more robust. A TCN is attractive here for three reasons: its dilated convolutions capture multi-scale temporal patterns that separate crackles, wheezes, and rhonchi; its convolutions run in parallel, which suits on-device inference; and a TCN can reach good sensitivity with few parameters \cite{fernando,le}. The present work therefore combines MFCC and GFCC features and a TCN with a complete portable prototype, and it compares the TCN against four other candidates under identical conditions. Table~\ref{tab:related} compares the reviewed studies with the proposed system. None of the reviewed studies describes a physical acquisition prototype, and each leaves at least one of the limitations listed.
+	Table~\ref{tab:related} summarizes the reviewed studies and the gap each leaves open. Across them, the recurring limitations are small or imbalanced datasets, non-standard preprocessing, limited noise robustness, and an emphasis on software only, with little attention to a physical device that can be used in the field. Models that explicitly capture temporal structure tend to be more robust. A TCN is attractive here for three reasons: its dilated convolutions capture multi-scale temporal patterns that separate crackles, wheezes, and rhonchi; its convolutions run in parallel, which suits on-device inference; and a TCN can reach good sensitivity with few parameters \cite{fernando,le}. The present work therefore combines MFCC and GFCC features and a TCN with a complete portable prototype, and it compares the TCN against four other candidates under identical conditions.
 	
 	\begin{table*}[t]
-		\caption{Comparison of the Proposed System With Related Studies}
+		\caption{Summary of Reviewed Models and Gaps Addressed by the Proposed System}
 		\label{tab:related}
 		\centering
-		\footnotesize
-		\renewcommand{\arraystretch}{1.15}
-		\begin{tabular}{@{}p{0.10\textwidth}p{0.19\textwidth}p{0.16\textwidth}p{0.09\textwidth}p{0.17\textwidth}p{0.21\textwidth}@{}}
+		\small
+		\begin{tabular}{p{2.4cm}p{3.2cm}p{5.0cm}p{5.6cm}}
 			\toprule
-			\textbf{Study} & \textbf{Model and input} & \textbf{Task} & \textbf{Hardware prototype} & \textbf{Reported result} & \textbf{Key limitation} \\
+			\textbf{Study} & \textbf{Model} & \textbf{Gap} & \textbf{Proposed system} \\
 			\midrule
-			Kim et al. \cite{kim} & VGG16 transfer learning on spectrograms & Normal/abnormal; crackle, wheeze, rhonchus & No & 86.5\% (binary), 85.7\% (multi-class) accuracy & Static spectrograms; limited patients; background noise \\
-			Zhang et al. \cite{zhang} & MLP (15-30-20) on 15 input features & Healthy vs.\ ASD & No & 94\% test accuracy & 112 subjects, single center, binary task only \\
-			Engin et al. \cite{engin} & DenseNet201 on gammatonegrams & Common lung sounds (multi-class) & No & 97.3\% $\pm$ 1.9\% accuracy & No standard preprocessing; class imbalance; cycle segmentation \\
-			Petmezas et al. \cite{petmezas} & CNN--LSTM with focal loss on STFT spectrograms & ICBHI, four classes & No & 76.39\% accuracy, 52.78\% sensitivity (inter-patient) & Small dataset; STFT features only \\
-			Le et al. \cite{le} & VGG19 + dual-branch TCN & ICBHI, cycle and recording level & No & 93.64\% sensitivity, 92.00\% specificity (binary, recording level) & Heavy backbone; leakage from non-patient-level splits \\
-			Fernando et al. \cite{fernando} & Multi-branch TCN + MLP & Lung sound event detection & No & F1 = 0.942 (inhalation); 276,255 parameters & Poor generalization on limited, noisy data \\
-			\midrule
-			\textbf{This study} & \textbf{TCN on MFCC + GFCC sequences, two output heads} & \textbf{NASD/ASD; wheeze, crackle, rhonchus at 12 points} & \textbf{Yes (Raspberry Pi 4)} & \textbf{Reported in Section~IV} & \textbf{Three target sounds only; adults 18--65 years; no diagnosis} \\
+			Kim et al. \cite{kim} & VGG16 transfer learning, spectrograms & Static spectrograms discard the sequential structure of breathing cycles & MFCC and GFCC sequences with a TCN that models temporal dependencies \\
+			Zhang et al. \cite{zhang} & MLP (15-30-20) & 112 subjects, single center, binary task, no temporal modeling & Twelve standardized points; NASD/ASD plus wheeze, crackle, rhonchus \\
+			Engin et al. \cite{engin} & DenseNet201, gammatonegram & No standard preprocessing; class imbalance; cycle segmentation issues & Defined preprocessing pipeline; class weights applied within training only \\
+			Le et al. \cite{le} & VGG19 + dual-branch TCN & Heavy backbone makes on-device use impractical & Lightweight TCN on Raspberry Pi 4 \\
+			Petmezas et al. \cite{petmezas} & CNN-LSTM, focal loss & Software only; low sensitivity across patients & Hardware prototype with stethoscope, MEMS microphone, and display \\
+			Fernando et al. \cite{fernando} & Multi-branch TCN + MLP & Event detection only; poor generalization on limited, noisy data & TCN with MFCC/GFCC input and classification at twelve points \\
 			\bottomrule
 		\end{tabular}
 	\end{table*}
